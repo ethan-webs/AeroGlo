@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroGlo - Transform Your Space with 16 Million Colors</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💡</text></svg>">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <span class="top-bar-text"><i class="fas fa-shipping-fast"></i> Free Shipping Worldwide</span>
+                </div>
+                <div class="col-md-6 text-end">
+                    <span class="top-bar-text"><i class="fas fa-map-marker-alt"></i> Store Locator</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg">
+                <div class="navbar-brand">
+                    <h1 class="logo">AeroGlo</h1>
+                </div>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#overview">Overview</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#features">Features</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#tech-specs">Tech Specs</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#support">Support</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <div class="color-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <h1 class="hero-title">Transform Your Space with 16 Million Colors</h1>
+                    <p class="hero-subtitle">Experience the future of smart home lighting with AeroGlo's revolutionary Wi-Fi enabled RGB lights.</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary btn-lg me-3">Buy Now</button>
+                        <button class="btn btn-outline-light btn-lg">Watch Video</button>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-visual">
+                        <div class="phone-mockup">
+                            <div class="phone-screen">
+                                <div class="app-interface">
+                                    <div class="color-preview"></div>
+                                    <div class="app-controls">
+                                        <div class="control-btn"><i class="fas fa-volume-up"></i></div>
+                                        <div class="control-btn"><i class="fas fa-music"></i></div>
+                                        <div class="control-btn"><i class="fas fa-microphone"></i></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Demo Section -->
+    <section class="interactive-demo" id="overview">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2>Experience the Magic</h2>
+                    <p>Try our interactive color picker to see how AeroGlo transforms any room instantly. Click on the color wheel to change the background and experience the power of 16 million colors.</p>
+                    <div class="demo-features">
+                        <div class="feature-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>Smart App Control</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-wifi"></i>
+                            <span>Wi-Fi Enabled</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Schedule & Timer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="color-picker-container">
+                        <div class="color-wheel" id="colorWheel">
+                            <div class="wheel-center"></div>
+                        </div>
+                        <div class="color-display">
+                            <span class="color-label">Selected Color:</span>
+                            <div class="color-preview-box" id="colorPreview"></div>
+                            <span class="color-hex" id="colorHex">#FF00FF</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Grid -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Smart Features That Illuminate Your Life</h2>
+                <p>Discover what makes AeroGlo the ultimate smart lighting solution</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-microphone"></i>
+                        </div>
+                        <h3>Voice Control</h3>
+                        <p>Control your lights with simple voice commands. Works with Alexa, Google Assistant, and Siri.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3>App Scenes</h3>
+                        <p>Create custom lighting scenes for different moods and activities. Save and share your favorites.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <h3>Music Sync</h3>
+                        <p>Lights dance to your music in real-time. Perfect for parties and creating immersive experiences.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>See AeroGlo in Action</h2>
+                <p>Real homes, real transformations</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=300&fit=crop" alt="Living Room with AeroGlo">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=400&fit=crop" alt="Bedroom with AeroGlo">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=350&fit=crop" alt="Kitchen with AeroGlo">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=250&fit=crop" alt="Bathroom with AeroGlo">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=300&fit=crop" alt="Office with AeroGlo">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=400&fit=crop" alt="Garden with AeroGlo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Specs -->
+    <section class="tech-specs" id="tech-specs">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Technical Specifications</h2>
+                <p>Everything you need to know about AeroGlo</p>
+            </div>
+            <div class="specs-table">
+                <div class="row spec-row">
+                    <div class="col-md-4 spec-label">Compatibility</div>
+                    <div class="col-md-8 spec-value">iOS 12+, Android 8+, Alexa, Google Assistant, HomeKit</div>
+                </div>
+                <div class="row spec-row">
+                    <div class="col-md-4 spec-label">Connectivity</div>
+                    <div class="col-md-8 spec-value">Wi-Fi 2.4GHz, Bluetooth 5.0</div>
+                </div>
+                <div class="row spec-row">
+                    <div class="col-md-4 spec-label">Power</div>
+                    <div class="col-md-8 spec-value">5W LED, 110-240V AC</div>
+                </div>
+                <div class="row spec-row">
+                    <div class="col-md-4 spec-label">Colors</div>
+                    <div class="col-md-8 spec-value">16.7 million RGB colors + 10,000+ white temperatures</div>
+                </div>
+                <div class="row spec-row">
+                    <div class="col-md-4 spec-label">Lifespan</div>
+                    <div class="col-md-8 spec-value">25,000 hours (3+ years of continuous use)</div>
+                </div>
+                <div class="row spec-row">
+                    <div class="col-md-4 spec-label">Warranty</div>
+                    <div class="col-md-8 spec-value">2 years limited warranty</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2>Limited Time Offer</h2>
+                    <p class="discount-text">Get 20% off your first AeroGlo purchase + Free Shipping</p>
+                    <p class="offer-details">Use code: <strong>AEROGLO20</strong> at checkout</p>
+                    <button class="btn btn-primary btn-lg">Shop Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="support">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <h3>AeroGlo</h3>
+                    <p>Revolutionizing smart home lighting with cutting-edge technology and beautiful design. Transform your space with 16 million colors.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h3>Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Installation Guide</a></li>
+                        <li><a href="#">Troubleshooting</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Returns & Warranty</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Bar -->
+    <div class="bottom-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <span>&copy; 2025 AeroGlo. All rights reserved.</span>
+                </div>
+                <div class="col-md-6 text-end">
+                    <span>Developed by <a href="https://RiverTheme.com" class="developer-link" target="_blank" rel="noopener noreferrer">RiverTheme</a></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
